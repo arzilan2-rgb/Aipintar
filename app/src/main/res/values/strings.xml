@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PintarAI</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_tutor">Tutor AI</string>
+    <string name="nav_quiz">Kuis</string>
+    <string name="nav_progress">Progres</string>
+    <string name="firebase_notice_short">Mode Sampel Lokal • Aktifkan Firebase di AI Studio untuk menghubungkan jawaban &amp; penilaian AI Gemini secara langsung.</string>
+    <string name="cd_hero_banner">Ilustrasi meja belajar interaktif</string>
+    <string name="cd_quiz_illustration">Ilustrasi kuis dan buku pelajaran</string>
+    <string name="cd_attach_image">Lampirkan foto soal</string>
+    <string name="cd_send_message">Kirim pesan</string>
+    <string name="cd_back">Kembali</string>
+</resources>

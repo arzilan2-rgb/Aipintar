@@ -1,0 +1,6 @@
+{
+  "name": "PintarAI",
+  "description": "Asisten belajar AI interaktif untuk semua mata pelajaran dengan fitur tutor chat, foto soal, dan kuis pilihan ganda atau esai berpenilaian otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
